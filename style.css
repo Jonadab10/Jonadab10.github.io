@@ -10,4 +10,12 @@
 .project-actions a{font:10px var(--mono);letter-spacing:.2px;color:#c5c8cf;border:1px solid #3a424e;padding:8px 10px;transition:color .2s,border-color .2s}
 .project-actions a span{color:var(--green);margin-left:5px}
 .project-actions a:hover{color:var(--white);border-color:var(--green)}
+.visual-newspaper{background:#172128;color:#f2f0e8}
+.newspaper-sheet{position:relative;width:49%;height:83%;padding:14px 15px;background:#e8e4d8;color:#101419;box-shadow:12px 12px 0 #c65e52;transform:rotate(-3deg)}
+.newspaper-masthead{display:block;text-align:center;font:12px var(--mono);letter-spacing:2px}
+.newspaper-rule{display:block;height:1px;background:#41403a;margin:7px 0 12px}
+.newspaper-headline{display:block;font-size:27px;line-height:.86;letter-spacing:-.7px}
+.newspaper-columns{display:flex;gap:5px;margin-top:12px}
+.newspaper-columns i{height:45px;flex:1;background:repeating-linear-gradient(to bottom,#79766e 0 1px,transparent 1px 5px)}
+.newspaper-mark{position:absolute;right:9%;bottom:13%;font:9px/1.6 var(--mono);letter-spacing:1px;color:#aab8bc}
 
